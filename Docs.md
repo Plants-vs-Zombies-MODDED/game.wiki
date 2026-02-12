@@ -1,1 +1,1 @@
-# [View Docs](https://docs.pvzm.net)
+# [View Docs (docs.pvzm.net)](https://docs.pvzm.net)
